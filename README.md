@@ -165,3 +165,7 @@ while running:
 
 pygame.quit()
 sys.exit()
+##How to Run
+1.install Python 3
+2.Install Pygame;'pip install pygame'
+3.Run the code
